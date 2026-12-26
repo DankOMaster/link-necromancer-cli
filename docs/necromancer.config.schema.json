@@ -1,5 +1,5 @@
 {
-  "$schema": "https://json-schema.org/draft-07/schema",
+  "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://raw.githubusercontent.com/lucifer-135/link-necromancer-cli/main/docs/necromancer.config.schema.json",
   "title": "Link Necromancer configuration",
   "description": "Configuration file (necromancer.config.json) for Link Necromancer.",

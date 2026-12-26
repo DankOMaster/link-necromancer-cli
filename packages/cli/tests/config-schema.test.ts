@@ -33,7 +33,7 @@ function loadSchema(): JsonSchemaNode {
 describe("docs/necromancer.config.schema.json", () => {
   it("declares a strict top-level JSON Schema object matching every config key", () => {
     const schema = loadSchema();
-    expect(schema.$schema).toMatch(/^https:\/\/json-schema\.org\//);
+    expect(schema.$schema).toBe("http://json-schema.org/draft-07/schema#");
     expect(schema.type).toBe("object");
     expect(schema.additionalProperties).toBe(false);
     expect(schema.properties).toBeDefined();
